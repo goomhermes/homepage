@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A chronological reference guide to major overlapping historical narratives in the Old Testament, including the Deuterocanonical books.">
+  <title>Overlapping Histories in the Old Testament</title>
+  <style>
+    :root {
+      --ink: #172b36;
+      --ink-soft: #445862;
+      --muted: #697a80;
+      --paper: #f5f3ed;
+      --surface: #fffefa;
+      --surface-alt: #f0f3f1;
+      --line: #d9dfda;
+      --accent: #9a6e2f;
+      --accent-soft: #f3ead9;
+      --teal: #285b5b;
+      --teal-soft: #e5efeb;
+      --shadow: 0 16px 44px rgba(24, 42, 48, .08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.55;
+    }
+    a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    .hero {
+      color: #f8f5ec;
+      background:
+        radial-gradient(circle at 82% 12%, rgba(197, 160, 96, .2), transparent 28%),
+        linear-gradient(125deg, #142b38 0%, #20464d 58%, #315d58 100%);
+      padding: 58px 24px 48px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .hero-inner, .page { max-width: 1180px; margin: 0 auto; }
+    .eyebrow {
+      color: #d9bd8e;
+      font: 700 .72rem/1.2 Arial, sans-serif;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      margin: 0 0 16px;
+    }
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(2.35rem, 5vw, 4.25rem);
+      font-weight: 500;
+      line-height: 1.03;
+      letter-spacing: -.035em;
+    }
+    .hero-subtitle {
+      max-width: 760px;
+      color: #dbe6e2;
+      font-size: 1.08rem;
+      margin: 20px 0 0;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 27px;
+      font: 600 .76rem Arial, sans-serif;
+      letter-spacing: .05em;
+    }
+    .hero-meta span {
+      border: 1px solid rgba(240, 234, 218, .28);
+      background: rgba(255,255,255,.07);
+      border-radius: 99px;
+      padding: 8px 12px;
+    }
+    .page { padding: 30px 24px 76px; }
+    .toolbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: center;
+      margin: -1px 0 24px;
+    }
+    .search-wrap { position: relative; }
+    .search-wrap label {
+      display: block;
+      font: 700 .72rem Arial, sans-serif;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+    #search {
+      width: 100%;
+      border: 1px solid #cbd4ce;
+      border-radius: 12px;
+      padding: 13px 16px;
+      background: var(--surface);
+      color: var(--ink);
+      font: 1rem Arial, sans-serif;
+      outline: none;
+      box-shadow: 0 2px 8px rgba(20,40,44,.03);
+    }
+    #search:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(40,91,91,.12); }
+    .search-hint { color: var(--muted); font: .78rem Arial, sans-serif; margin-top: 6px; }
+    .toolbar-actions { display: flex; gap: 8px; align-self: end; }
+    button {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font: 700 .78rem Arial, sans-serif;
+      cursor: pointer;
+    }
+    button:hover { border-color: var(--teal); color: var(--teal); }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+    .intro-card, .note-card {
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+    .intro-card { background: var(--surface); border: 1px solid var(--line); }
+    .note-card { background: var(--teal-soft); border: 1px solid #d4e2dc; }
+    .card-kicker {
+      margin: 0 0 7px;
+      color: var(--accent);
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .intro-card h2, .note-card h2 {
+      margin: 0 0 9px;
+      font-size: 1.35rem;
+      font-weight: 500;
+    }
+    .intro-card p, .note-card p { margin: 0; color: var(--ink-soft); font-size: .98rem; }
+    .priority-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 20px 0 30px;
+    }
+    .priority-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 14px 15px;
+      min-height: 84px;
+    }
+    .priority-item strong { display: block; font-size: .95rem; font-weight: 600; }
+    .priority-item span { color: var(--muted); display: block; margin-top: 4px; font: .78rem Arial, sans-serif; }
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 30px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255,254,250,.75);
+    }
+    .section-nav a {
+      text-decoration: none;
+      border-radius: 99px;
+      padding: 7px 11px;
+      color: var(--ink-soft);
+      background: var(--surface-alt);
+      font: 700 .73rem Arial, sans-serif;
+    }
+    .section-nav a:hover { background: var(--teal); color: white; }
+    .history-section {
+      margin: 0 0 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      scroll-margin-top: 18px;
+    }
+    .section-head {
+      display: grid;
+      grid-template-columns: 56px minmax(0,1fr) auto;
+      align-items: center;
+      gap: 15px;
+      padding: 21px 24px;
+      background: linear-gradient(100deg, #f8f7f1, #eff3ef);
+      border-bottom: 1px solid var(--line);
+    }
+    .section-number {
+      width: 46px; height: 46px;
+      display: grid; place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--teal);
+      font: 700 1rem Arial, sans-serif;
+    }
+    .section-head h2 { margin: 0; font-size: 1.5rem; font-weight: 500; line-height: 1.16; }
+    .section-head p { margin: 5px 0 0; color: var(--muted); font: .8rem Arial, sans-serif; }
+    .section-tag {
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #eadcc3;
+      padding: 6px 9px;
+      border-radius: 99px;
+      white-space: nowrap;
+      font: 700 .66rem Arial, sans-serif;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .section-content { padding: 6px 24px 22px; }
+    .section-intro { color: var(--ink-soft); margin: 13px 0 12px; font-size: .94rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .91rem; }
+    thead th {
+      padding: 12px 13px;
+      text-align: left;
+      background: #edf2ef;
+      color: #34504f;
+      font: 700 .7rem Arial, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      border-bottom: 1px solid var(--line);
+    }
+    tbody tr { border-bottom: 1px solid #e9ece7; }
+    tbody tr:last-child { border-bottom: 0; }
+    tbody tr:nth-child(even) { background: #fbfbf7; }
+    td { vertical-align: top; padding: 11px 13px; }
+    td:first-child { width: 44%; font-weight: 600; color: #243c45; }
+    td:last-child { color: var(--ink-soft); }
+    .refs { font-family: Georgia, "Times New Roman", serif; }
+    .subheading {
+      margin: 25px 0 10px;
+      color: var(--teal);
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+    .book-list {
+      display: flex; flex-wrap: wrap; gap: 7px;
+      margin: 10px 0 3px;
+    }
+    .book-list span {
+      border: 1px solid #dce3de;
+      background: #f4f7f3;
+      border-radius: 7px;
+      padding: 5px 8px;
+      color: #49605e;
+      font: .78rem Arial, sans-serif;
+    }
+    .closing {
+      margin-top: 30px;
+      padding: 25px 27px;
+      color: #f7f5ed;
+      background: #1c3942;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .closing h2 { margin: 0 0 13px; color: #e3c493; font-size: 1.45rem; font-weight: 500; }
+    .closing ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 48px; }
+    .closing li { padding: 0 0 8px 4px; break-inside: avoid; color: #e2eae5; }
+    .closing strong { color: #fff; }
+    footer {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px 34px;
+      color: var(--muted);
+      font: .78rem/1.5 Arial, sans-serif;
+    }
+    .empty-state { display: none; padding: 25px; text-align: center; color: var(--muted); background: var(--surface); border: 1px dashed var(--line); border-radius: 14px; }
+    .top-link { display: inline-block; margin-top: 12px; font: 700 .75rem Arial, sans-serif; }
+    @media (max-width: 760px) {
+      .hero { padding: 43px 20px 37px; }
+      .page { padding: 22px 15px 54px; }
+      .toolbar { grid-template-columns: 1fr; }
+      .toolbar-actions { align-self: auto; }
+      .intro-grid { grid-template-columns: 1fr; }
+      .priority-list { grid-template-columns: 1fr 1fr; }
+      .section-head { grid-template-columns: 43px 1fr; padding: 17px; }
+      .section-number { width: 39px; height: 39px; }
+      .section-head h2 { font-size: 1.25rem; }
+      .section-tag { grid-column: 2; justify-self: start; }
+      .section-content { padding: 5px 14px 17px; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      thead { display: none; }
+      tbody tr { padding: 10px 0; }
+      td { padding: 4px 9px; }
+      td:first-child { width: 100%; font-size: .94rem; }
+      td:last-child { padding-top: 2px; font-size: .88rem; }
+      .closing ol { columns: 1; }
+    }
+    @media (max-width: 420px) {
+      .priority-list { grid-template-columns: 1fr; }
+      .hero-meta { gap: 7px; }
+      .hero-meta span { font-size: .68rem; }
+      .section-nav { padding: 10px; }
+    }
+    @media print {
+      body { background: white; }
+      .hero { background: #1b3b45 !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .toolbar, .section-nav, .top-link { display: none !important; }
+      .page { max-width: none; padding: 15px 0; }
+      .history-section, .intro-card, .note-card { box-shadow: none; break-inside: avoid; }
+      .history-section { break-inside: auto; }
+      tr { break-inside: avoid; }
+      footer { padding: 0; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">A chronological reference guide</p>
+      <h1>Overlapping Histories<br>in the Old Testament</h1>
+      <p class="hero-subtitle">A guide to events and periods narrated in more than one biblical book, from the patriarchal and Exodus traditions through the monarchy, exile, restoration, and Maccabean period.</p>
+      <div class="hero-meta">
+        <span>CHRONOLOGICAL ORDER</span>
+        <span>PARALLEL PASSAGES</span>
+        <span>CATHOLIC CANON INCLUDED</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="toolbar" aria-label="Page tools">
+      <div class="search-wrap">
+        <label for="search">Search events, books, or chapter references</label>
+        <input id="search" type="search" placeholder="e.g. Hezekiah, Temple, Jeremiah 52…" autocomplete="off">
+        <div class="search-hint" id="search-count" aria-live="polite">Showing all sections and entries.</div>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" id="expand-all">Expand all</button>
+        <button type="button" id="clear-search">Clear search</button>
+        <button type="button" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <div class="intro-grid">
+      <section class="intro-card">
+        <p class="card-kicker">How to use this guide</p>
+        <h2>Compare the same history across different books</h2>
+        <p>Each row identifies an event or historical period and gives the corresponding passages. The references are grouped chronologically rather than by biblical book, so that parallel accounts can be read side by side.</p>
+      </section>
+      <aside class="note-card">
+        <p class="card-kicker">A distinction worth keeping</p>
+        <h2>Not every overlap is the same kind</h2>
+        <p>Some passages are extended parallel narratives. Others are brief retrospectives, prophetic references, psalmic retellings, or books set within the same historical period. The lists below include all these forms and identify the broader retellings separately where useful.</p>
+      </aside>
+    </div>
+
+    <div class="priority-list" aria-label="Principal comparative groups">
+      <div class="priority-item"><strong>Samuel &amp; Chronicles</strong><span>Saul, David, Solomon, Judah</span></div>
+      <div class="priority-item"><strong>Kings &amp; Isaiah</strong><span>Ahaz, Hezekiah, Assyria</span></div>
+      <div class="priority-item"><strong>Kings &amp; Jeremiah</strong><span>Jerusalem and the exile</span></div>
+      <div class="priority-item"><strong>Ezra &amp; Nehemiah</strong><span>Return and restoration</span></div>
+      <div class="priority-item"><strong>Ezra, Haggai &amp; Zechariah</strong><span>Second Temple rebuilding</span></div>
+      <div class="priority-item"><strong>1 &amp; 2 Maccabees</strong><span>Persecution and revolt</span></div>
+    </div>
+
+    <nav class="section-nav" aria-label="Jump to section">
+      <a href="#early">1. Early history</a>
+      <a href="#saul-david">2. Saul &amp; David</a>
+      <a href="#solomon">3. Solomon</a>
+      <a href="#divided">4. Divided kingdom</a>
+      <a href="#isaiah">5. Kings &amp; Isaiah</a>
+      <a href="#exile">6. Babylonian exile</a>
+      <a href="#return">7. Return from exile</a>
+      <a href="#maccabees">8. Maccabean period</a>
+      <a href="#retellings">9. Retellings</a>
+    </nav>
+
+    <div id="no-results" class="empty-state">No matching entries. Try another name, event, or biblical reference.</div>
+
+    <section class="history-section" id="early" data-section>
+      <div class="section-head">
+        <div class="section-number">01</div>
+        <div><h2>Early History: Genesis, Exodus, Deuteronomy, Joshua &amp; Judges</h2><p>Creation, the Exodus, wilderness traditions, conquest, and the settlement of the land</p></div>
+        <span class="section-tag">Foundational narratives</span>
+      </div>
+      <div class="section-content">
+        <table>
+          <thead><tr><th>Historical event or theme</th><th>Overlapping passages</th></tr></thead>
+          <tbody>
+            <tr><td>Creation</td><td class="refs">Genesis 1:1–2:3; Genesis 2:4–25</td></tr>
+            <tr><td>Exodus from Egypt and the wilderness journey</td><td class="refs">Exodus 1–19; Deuteronomy 1–4; Deuteronomy 6–11</td></tr>
+            <tr><td>Golden calf</td><td class="refs">Exodus 32; Deuteronomy 9:7–21; Psalm 106:19–23; Nehemiah 9:16–18</td></tr>
+            <tr><td>Spies sent into Canaan and the rebellion</td><td class="refs">Numbers 13–14; Deuteronomy 1:19–46</td></tr>
+            <tr><td>Balaam and Balak</td><td class="refs">Numbers 22–24; Deuteronomy 23:4–5; Joshua 24:9–10; Micah 6:5</td></tr>
+            <tr><td>Conquest of Canaan</td><td class="refs">Joshua 1–12; Judges 1</td></tr>
+            <tr><td>Caleb's conquest of Debir and Achsah</td><td class="refs">Joshua 15:13–19; Judges 1:10–15</td></tr>
+            <tr><td>Capture of Jerusalem</td><td class="refs">Joshua 15:63; Judges 1:21</td></tr>
+            <tr><td>Capture of Laish and settlement of Dan</td><td class="refs">Joshua 19:47; Judges 18:27–29</td></tr>
+            <tr><td>Joshua's farewell and review of Israel's history</td><td class="refs">Joshua 24; Psalm 105; Nehemiah 9</td></tr>
+          </tbody>
+        </table>
+        <h3 class="subheading">Broader retellings of the Exodus and wilderness period</h3>
+        <p class="section-intro">These passages revisit the Exodus, wilderness, and conquest traditions from later historical or theological perspectives.</p>
+        <div class="book-list"><span>Psalm 78</span><span>Psalm 105</span><span>Psalm 106</span><span>Psalm 135</span><span>Psalm 136</span><span>Ezekiel 20</span><span>Nehemiah 9</span><span>Wisdom 10–19</span></div>
+      </div>
+    </section>
+
+    <section class="history-section" id="saul-david" data-section>
+      <div class="section-head">
+        <div class="section-number">02</div>
+        <div><h2>Saul and David: Samuel &amp; Chronicles</h2><p>One of the largest collections of parallel historical narratives</p></div>
+        <span class="section-tag">Extensive parallels</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Historical event</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>Saul's final battle and death</td><td class="refs">1 Samuel 31; 1 Chronicles 10</td></tr>
+          <tr><td>David's establishment as king</td><td class="refs">2 Samuel 5:1–10; 1 Chronicles 11:1–9</td></tr>
+          <tr><td>David captures Jerusalem</td><td class="refs">2 Samuel 5:6–10; 1 Chronicles 11:4–9</td></tr>
+          <tr><td>David's palace and establishment</td><td class="refs">2 Samuel 5:11–16; 1 Chronicles 14:1–7</td></tr>
+          <tr><td>David's wars against the Philistines</td><td class="refs">2 Samuel 5:17–25; 1 Chronicles 14:8–17</td></tr>
+          <tr><td>First attempt to bring the Ark to Jerusalem</td><td class="refs">2 Samuel 6:1–11; 1 Chronicles 13</td></tr>
+          <tr><td>Bringing the Ark to Jerusalem</td><td class="refs">2 Samuel 6:12–23; 1 Chronicles 15–16</td></tr>
+          <tr><td>Davidic covenant</td><td class="refs">2 Samuel 7; 1 Chronicles 17</td></tr>
+          <tr><td>David's military victories</td><td class="refs">2 Samuel 8; 1 Chronicles 18</td></tr>
+          <tr><td>War against Ammon and Aram</td><td class="refs">2 Samuel 10; 1 Chronicles 19</td></tr>
+          <tr><td>War against the Ammonites and capture of Rabbah</td><td class="refs">2 Samuel 11:1–27; 2 Samuel 12:29–31; 1 Chronicles 20:1–3</td></tr>
+          <tr><td>David's mighty men</td><td class="refs">2 Samuel 23:8–39; 1 Chronicles 11:10–47</td></tr>
+          <tr><td>David's census</td><td class="refs">2 Samuel 24; 1 Chronicles 21</td></tr>
+          <tr><td>David's song of deliverance</td><td class="refs">2 Samuel 22; Psalm 18</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="history-section" id="solomon" data-section>
+      <div class="section-head">
+        <div class="section-number">03</div>
+        <div><h2>Solomon: Kings &amp; Chronicles</h2><p>The succession, wisdom, construction, dedication, and later years of Solomon</p></div>
+        <span class="section-tag">Royal history</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Historical event</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>David's final instructions and Solomon's succession</td><td class="refs">1 Kings 2:1–12; 1 Chronicles 23:1; 1 Chronicles 28–29</td></tr>
+          <tr><td>Solomon receives wisdom</td><td class="refs">1 Kings 3:4–15; 2 Chronicles 1:2–13</td></tr>
+          <tr><td>Solomon's administration and preparations for the Temple</td><td class="refs">1 Kings 4–5; 2 Chronicles 1–2</td></tr>
+          <tr><td>Construction of the Temple</td><td class="refs">1 Kings 6–7; 2 Chronicles 3–4</td></tr>
+          <tr><td>Ark transferred into the Temple</td><td class="refs">1 Kings 8:1–11; 2 Chronicles 5:2–14</td></tr>
+          <tr><td>Temple dedication and Solomon's prayer</td><td class="refs">1 Kings 8; 2 Chronicles 6–7</td></tr>
+          <tr><td>God's covenant with Solomon</td><td class="refs">1 Kings 9:1–9; 2 Chronicles 7:11–22</td></tr>
+          <tr><td>Solomon's other building projects</td><td class="refs">1 Kings 9:10–28; 2 Chronicles 8</td></tr>
+          <tr><td>Queen of Sheba visits Solomon</td><td class="refs">1 Kings 10:1–13; 2 Chronicles 9:1–12</td></tr>
+          <tr><td>Solomon's wealth and military resources</td><td class="refs">1 Kings 10:14–29; 2 Chronicles 9:13–28</td></tr>
+          <tr><td>Solomon's death</td><td class="refs">1 Kings 11:41–43; 2 Chronicles 9:29–31</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="history-section" id="divided" data-section>
+      <div class="section-head">
+        <div class="section-number">04</div>
+        <div><h2>The Divided Kingdom: Kings &amp; Chronicles</h2><p>The northern and southern kingdoms, with Chronicles concentrating especially on Judah</p></div>
+        <span class="section-tag">Monarchic period</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Historical period or king</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>Division of the kingdom under Rehoboam and Jeroboam</td><td class="refs">1 Kings 12–14; 2 Chronicles 10–13</td></tr>
+          <tr><td>Abijah</td><td class="refs">1 Kings 15:1–8; 2 Chronicles 13</td></tr>
+          <tr><td>Asa</td><td class="refs">1 Kings 15:9–24; 2 Chronicles 14–16</td></tr>
+          <tr><td>Jehoshaphat</td><td class="refs">1 Kings 22:41–50; 2 Chronicles 17–20</td></tr>
+          <tr><td>Jehoshaphat and Ahab's war against Aram</td><td class="refs">1 Kings 22:1–40; 2 Chronicles 18</td></tr>
+          <tr><td>Jehoram</td><td class="refs">2 Kings 8:16–24; 2 Chronicles 21</td></tr>
+          <tr><td>Ahaziah of Judah</td><td class="refs">2 Kings 8:25–29; 2 Chronicles 22:1–9</td></tr>
+          <tr><td>Athaliah and Joash</td><td class="refs">2 Kings 11–12; 2 Chronicles 22:10–24:27</td></tr>
+          <tr><td>Amaziah</td><td class="refs">2 Kings 14:1–22; 2 Chronicles 25</td></tr>
+          <tr><td>Uzziah (Azariah)</td><td class="refs">2 Kings 15:1–7; 2 Chronicles 26</td></tr>
+          <tr><td>Jotham</td><td class="refs">2 Kings 15:32–38; 2 Chronicles 27</td></tr>
+          <tr><td>Ahaz</td><td class="refs">2 Kings 16; 2 Chronicles 28</td></tr>
+          <tr><td>Manasseh</td><td class="refs">2 Kings 21:1–18; 2 Chronicles 33:1–20</td></tr>
+          <tr><td>Amon</td><td class="refs">2 Kings 21:19–26; 2 Chronicles 33:21–25</td></tr>
+          <tr><td>Josiah and his religious reforms</td><td class="refs">2 Kings 22–23; 2 Chronicles 34–35</td></tr>
+          <tr><td>Jehoahaz</td><td class="refs">2 Kings 23:31–34; 2 Chronicles 36:1–4</td></tr>
+          <tr><td>Jehoiakim</td><td class="refs">2 Kings 23:35–24:7; 2 Chronicles 36:5–8</td></tr>
+          <tr><td>Jehoiachin</td><td class="refs">2 Kings 24:8–17; 2 Chronicles 36:9–10</td></tr>
+          <tr><td>Zedekiah</td><td class="refs">2 Kings 24:18–25:21; 2 Chronicles 36:11–21</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="history-section" id="isaiah" data-section>
+      <div class="section-head">
+        <div class="section-number">05</div>
+        <div><h2>Kings, Isaiah &amp; Chronicles</h2><p>Ahaz, Hezekiah, the Assyrian threat, and Jerusalem's deliverance</p></div>
+        <span class="section-tag">Three-way parallels</span>
+      </div>
+      <div class="section-content">
+        <p class="section-intro">The Hezekiah material is a particularly clear three-way comparison: 2 Kings 18–20, Isaiah 36–39, and 2 Chronicles 32.</p>
+        <table><thead><tr><th>Historical event</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>Ahaz and the Syro-Ephraimite crisis</td><td class="refs">2 Kings 16:5–9; 2 Chronicles 28:5–21; Isaiah 7–8</td></tr>
+          <tr><td>Hezekiah's religious reforms</td><td class="refs">2 Chronicles 29–31; compare 2 Kings 18:4–6</td></tr>
+          <tr><td>Assyrian invasion under Sennacherib</td><td class="refs">2 Kings 18:13–37; Isaiah 36; 2 Chronicles 32:1–19</td></tr>
+          <tr><td>Hezekiah's prayer and God's deliverance of Jerusalem</td><td class="refs">2 Kings 19; Isaiah 37; 2 Chronicles 32:20–21</td></tr>
+          <tr><td>Hezekiah's illness and recovery</td><td class="refs">2 Kings 20:1–11; Isaiah 38; 2 Chronicles 32:24</td></tr>
+          <tr><td>Babylonian ambassadors visit Hezekiah</td><td class="refs">2 Kings 20:12–19; Isaiah 39</td></tr>
+          <tr><td>Hezekiah's death</td><td class="refs">2 Kings 20:20–21; 2 Chronicles 32:32–33</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="history-section" id="exile" data-section>
+      <div class="section-head">
+        <div class="section-number">06</div>
+        <div><h2>The Babylonian Conquest and Destruction of Jerusalem</h2><p>Kings, Jeremiah, Chronicles, and Daniel recount different aspects of the crisis and exile</p></div>
+        <span class="section-tag">Exile</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Historical event</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>Babylonian subjugation under Jehoiakim</td><td class="refs">2 Kings 24:1–7; 2 Chronicles 36:5–7; Daniel 1:1–2</td></tr>
+          <tr><td>Jehoiachin's surrender and deportation</td><td class="refs">2 Kings 24:8–17; 2 Chronicles 36:9–10</td></tr>
+          <tr><td>Zedekiah's rebellion and the siege of Jerusalem</td><td class="refs">2 Kings 24:18–25:4; Jeremiah 37–39; Jeremiah 52:1–7</td></tr>
+          <tr><td>Capture of Jerusalem</td><td class="refs">2 Kings 25:1–12; Jeremiah 39:1–10; Jeremiah 52:4–16</td></tr>
+          <tr><td>Destruction of the Temple and Jerusalem</td><td class="refs">2 Kings 25:8–21; Jeremiah 52:12–27; 2 Chronicles 36:17–21</td></tr>
+          <tr><td>Gedaliah appointed governor</td><td class="refs">2 Kings 25:22–26; Jeremiah 40–41</td></tr>
+          <tr><td>Assassination of Gedaliah</td><td class="refs">2 Kings 25:25–26; Jeremiah 41</td></tr>
+          <tr><td>Jehoiachin released from prison in Babylon</td><td class="refs">2 Kings 25:27–30; Jeremiah 52:31–34</td></tr>
+        </tbody></table>
+        <p class="section-intro"><strong>Especially close parallel:</strong> Jeremiah 52 substantially parallels the closing historical account in 2 Kings 24–25. Jeremiah 40–43 gives a much fuller treatment of the events surrounding Gedaliah than 2 Kings 25:22–26.</p>
+      </div>
+    </section>
+
+    <section class="history-section" id="return" data-section>
+      <div class="section-head">
+        <div class="section-number">07</div>
+        <div><h2>The Return from Exile: Chronicles, Ezra, Nehemiah &amp; the Prophets</h2><p>The restoration of the community and reconstruction of the Second Temple</p></div>
+        <span class="section-tag">Post-exilic period</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Historical event</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>Cyrus's decree permitting the return</td><td class="refs">2 Chronicles 36:22–23; Ezra 1:1–4</td></tr>
+          <tr><td>List of the first returning exiles</td><td class="refs">Ezra 2; Nehemiah 7:6–73</td></tr>
+          <tr><td>Restoration of the altar and sacrifices</td><td class="refs">Ezra 3:1–6</td></tr>
+          <tr><td>Foundation of the Second Temple</td><td class="refs">Ezra 3:8–13; Haggai 2:18–19; Zechariah 4:9–10</td></tr>
+          <tr><td>Opposition to rebuilding the Temple</td><td class="refs">Ezra 4–6; Haggai 1; Zechariah 1–8</td></tr>
+          <tr><td>Completion of the Second Temple</td><td class="refs">Ezra 6:13–22; Haggai 1–2; Zechariah 1–8</td></tr>
+        </tbody></table>
+        <p class="section-intro">Haggai and Zechariah prophesy in the same broad historical setting as Ezra 5–6: the rebuilding of the Second Temple under Zerubbabel.</p>
+      </div>
+    </section>
+
+    <section class="history-section" id="maccabees" data-section>
+      <div class="section-head">
+        <div class="section-number">08</div>
+        <div><h2>The Maccabean Period: 1 &amp; 2 Maccabees</h2><p>Parallel accounts of persecution, revolt, military campaigns, and Temple rededication</p></div>
+        <span class="section-tag">Deuterocanonical books</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Historical event</th><th>Overlapping passages</th></tr></thead><tbody>
+          <tr><td>Persecution under Antiochus IV</td><td class="refs">1 Maccabees 1; 2 Maccabees 4–7</td></tr>
+          <tr><td>Judas Maccabeus's uprising</td><td class="refs">1 Maccabees 3–4; 2 Maccabees 8–10</td></tr>
+          <tr><td>Military campaigns against neighboring peoples</td><td class="refs">1 Maccabees 5; 2 Maccabees 10:24–38; 2 Maccabees 12</td></tr>
+          <tr><td>Campaigns of Lysias</td><td class="refs">1 Maccabees 4:26–35; 1 Maccabees 6:18–63; 2 Maccabees 11; 2 Maccabees 13</td></tr>
+          <tr><td>Purification and rededication of the Temple</td><td class="refs">1 Maccabees 4:36–61; 2 Maccabees 10:1–8</td></tr>
+          <tr><td>Conflict with Nicanor and his defeat</td><td class="refs">1 Maccabees 7:26–50; 2 Maccabees 14–15</td></tr>
+        </tbody></table>
+        <p class="section-intro">The two books cover overlapping periods and events, but they are independent historical accounts, not consecutive volumes in a single narrative.</p>
+      </div>
+    </section>
+
+    <section class="history-section" id="retellings" data-section>
+      <div class="section-head">
+        <div class="section-number">09</div>
+        <div><h2>Other Significant Historical Retellings</h2><p>Later summaries that revisit earlier periods of Israel's history</p></div>
+        <span class="section-tag">Retrospective accounts</span>
+      </div>
+      <div class="section-content">
+        <table><thead><tr><th>Book or passage</th><th>Earlier history being recalled</th></tr></thead><tbody>
+          <tr><td>1 Samuel 12:6–15</td><td>Exodus, wilderness, conquest, and the period of the Judges</td></tr>
+          <tr><td>Judges 2:6–23</td><td>Joshua's generation and the subsequent cycles of the Judges</td></tr>
+          <tr><td>2 Kings 17:7–23</td><td>Israel's history and the reasons for the fall of Samaria</td></tr>
+          <tr><td>2 Chronicles 36:15–21</td><td>Judah's unfaithfulness and the Babylonian exile</td></tr>
+          <tr><td>Psalm 78</td><td>Israel's history from Egypt through David</td></tr>
+          <tr><td>Psalm 105</td><td>The patriarchs, Exodus, and wilderness</td></tr>
+          <tr><td>Psalm 106</td><td>Exodus, wilderness, conquest, and Israel's recurring rebellion</td></tr>
+          <tr><td>Nehemiah 9</td><td>Abraham, Exodus, wilderness, conquest, Judges, monarchy, and exile</td></tr>
+          <tr><td>Ezekiel 20</td><td>Israel's history from Egypt through the wilderness</td></tr>
+          <tr><td>Wisdom 10–19</td><td>A theological retelling of Israel's history, especially the Exodus</td></tr>
+          <tr><td>Sirach 44–50</td><td>A survey of Israel's ancestors and important leaders</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section class="closing">
+      <h2>The principal groups to study comparatively</h2>
+      <ol>
+        <li><strong>Samuel–Chronicles:</strong> Saul, David, Solomon, and the kings of Judah.</li>
+        <li><strong>Kings–Isaiah:</strong> Especially Ahaz and Hezekiah.</li>
+        <li><strong>Kings–Jeremiah:</strong> Jerusalem's destruction and the Babylonian exile.</li>
+        <li><strong>Ezra–Nehemiah:</strong> The return from exile and restoration of the community.</li>
+        <li><strong>Ezra–Haggai–Zechariah:</strong> Reconstruction of the Second Temple.</li>
+        <li><strong>1–2 Maccabees:</strong> Persecution and revolt under Antiochus IV.</li>
+      </ol>
+      <a class="top-link" href="#top" style="color:#e3c493">Back to top ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Scope: major narrative overlaps and substantial historical retrospectives in the Old Testament, including the Deuterocanonical books. This is a study guide rather than an exhaustive catalogue of every allusion or shared historical reference. Biblical book and chapter references are provided for direct comparison.</p>
+  </footer>
+
+  <script>
+    const search = document.getElementById('search');
+    const sections = [...document.querySelectorAll('[data-section]')];
+    const noResults = document.getElementById('no-results');
+    const count = document.getElementById('search-count');
+
+    function filterEntries() {
+      const term = search.value.trim().toLocaleLowerCase();
+      let visibleSections = 0;
+      let visibleRows = 0;
+      sections.forEach(section => {
+        let sectionRows = 0;
+        section.querySelectorAll('tbody tr').forEach(row => {
+          const matches = !term || row.textContent.toLocaleLowerCase().includes(term);
+          row.hidden = !matches;
+          if (matches) sectionRows++;
+        });
+        const introMatches = term && section.querySelectorAll('tbody tr').length === 0 && section.textContent.toLocaleLowerCase().includes(term);
+        const visible = !term || sectionRows > 0 || introMatches;
+        section.hidden = !visible;
+        if (visible) visibleSections++;
+        visibleRows += sectionRows;
+      });
+      noResults.style.display = visibleSections ? 'none' : 'block';
+      if (!term) count.textContent = 'Showing all sections and entries.';
+      else count.textContent = `${visibleRows} matching table entr${visibleRows === 1 ? 'y' : 'ies'} in ${visibleSections} section${visibleSections === 1 ? '' : 's'}.`;
+    }
+
+    search.addEventListener('input', filterEntries);
+    document.getElementById('clear-search').addEventListener('click', () => {
+      search.value = '';
+      filterEntries();
+      search.focus();
+    });
+    document.getElementById('expand-all').addEventListener('click', () => {
+      sections.forEach(section => section.hidden = false);
+      search.value = '';
+      filterEntries();
+      window.scrollTo({ top: document.querySelector('.section-nav').offsetTop, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
